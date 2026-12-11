@@ -56,17 +56,6 @@
 ![RAG](https://img.shields.io/badge/-RAG-6E56CF?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/-AI%20Agents-6E56CF?style=flat-square)
 
----
-
-### 💼 Highlights
-
-- **Team Lead, Rumrail LLC** — Led a 5+ engineer team migrating a multi-tenant SaaS platform to microservices, cutting API response times by 30%
-- **Backend Developer, Resimator Oy** — Built event-driven backend for restaurant POS/kiosk platform, reducing response times by ~20%
-- **Senior Backend Developer, Young Minds Creation** — Delivered digital solutions for the Ministry of Health, UNDP, UNICEF, and Swisscontact; awarded **Developer of the Year**
-- **Graduate Research Assistant** — Built blockchain-based access control for P2P/IoT networks and led a university-wide AI hackathon (13 teams)
-
----
-
 ### 📊 GitHub Stats
 
 <p align="center">
